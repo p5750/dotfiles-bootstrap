@@ -22,9 +22,8 @@ The script re-attaches `/dev/tty`, so the GitHub login works even through the pi
 
 This script stays deliberately ignorant of the private repo's layout — it clones
 and hands over. Validating that the checkout actually describes this machine, and
-resolving `DOTFILES_PROFILE` (prompting interactively if unset), are the dotfiles'
-own job — see its `scripts/common.bash` and `scripts/setup-mac.bash` — and it aborts
-with instructions if either fails.
+anything else the setup needs from the operator, are the dotfiles' own job, and it
+aborts with instructions if that fails.
 
 Homebrew is **not** installed here — the dotfiles' `scripts/setup-homebrew.bash` does
 that with a commit-pinned installer, and Homebrew is cask-only in that repo. Likewise

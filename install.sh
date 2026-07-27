@@ -8,8 +8,8 @@
 #   - Homebrew itself is installed later by the dotfiles' own setup scripts, with a
 #     commit-pinned installer, so it is deliberately absent here.
 #   - Keep this script ignorant of the private repo's layout: it clones and hands
-#     over. Validation of the checkout, and resolving DOTFILES_PROFILE, live on the
-#     other side (scripts/common.bash prompts for it if unset).
+#     over. Validating the checkout, and anything else the setup needs from the
+#     operator, happen on the other side.
 #   - `darwin-rebuild switch` does NOT need an external git: Nix >= 2.19 resolves
 #     `git+file:` via libgit2. git is needed only to clone.
 set -euo pipefail
